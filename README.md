@@ -3,8 +3,3 @@
 
 I'm a rising senior **Software Engineering** student at the **University of Waterloo**.
 
-Feel free to reach out if you think I can bring value to your _engineering_ or _product_ teams!
-
-- Email: p25wang [at] uwaterloo [dot] ca
-- Linkedin: https://www.linkedin.com/in/p25wang/
-
